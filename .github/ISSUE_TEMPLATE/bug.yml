@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=https://www.schemastore.org/github-issue-forms.json
+---
+name: Bug report
+description: A problem you ran into while using this project
+body:
+  - type: textarea
+    id: ran
+    attributes:
+      label: What you ran
+      description: The commands or code, and any configuration that matters.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: The full output or error, and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: This project, your operating system, and Python if it applies.
+    validations:
+      required: true
+  - type: input
+    id: ai
+    attributes:
+      label: AI use
+      description: >-
+        The tool, model and version that helped you find this or write it. Write "None" if you didn't use AI.
+      placeholder: None
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you submit
+      options:
+        - label: >-
+            I'm a person, and I read this issue before posting it.
+          required: true
+        - label: >-
+            I searched for an existing issue about this.
+          required: true
